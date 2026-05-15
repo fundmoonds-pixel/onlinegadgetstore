@@ -1,0 +1,67 @@
+    
+.ddd{
+	width: 100%;
+	border-collapse: collapse;
+    /* background-color:  white; */
+	/* margin: 40px 70px 90px 0px; */
+	margin: 40px 75px 60px 15px;
+    
+}
+
+.ddd .ddd-sss .ggg{
+  padding:15px 15px;
+  border: 1px rgb(101, 83, 83);
+  border-radius: 10%;
+  color: white;
+  
+}
+
+
+.ggg{
+	box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px; width:257px;
+	color: white;
+	background-color:  white;
+}
+
+
+
+
+/*responsive*/
+
+@media(max-width: 500px){
+
+	.ddd,.ddd-sss, .ddd-sss .ggg, .ggg{
+		display: block;
+		width: 100%;
+	}
+	.ddd-sss{
+		margin-bottom:15px;
+	}
+	.ddd-sss .ggg {
+		text-align: right;
+		padding-left: 50%;
+		text-align: right;
+		position: relative;
+	}
+	.ddd-sss .ggg::before{
+		content: attr(data-label);
+		position: absolute;
+		left:0;
+		width: 50%;
+		padding-left:15px;
+		font-size:15px;
+		font-weight: bold;
+		text-align: left;
+	}
+}
+
+
+.ddd-sss .ggg {
+    width:  170px;
+    height: 170px;
+    margin: 10px 7px 1px 80px;
+    
+}
+
+
+

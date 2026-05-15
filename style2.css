@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f0d1d1;
+    
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(0);
+       
+    }
+
+    to {
+        transform: translateX(-100%);
+        
+    }
+}
+
+.logo {
+   
+    overflow: hidden;
+    padding: 40px 0;
+    background: rgb(249, 232, 232);
+    margin: 0 0 40px 0;
+    white-space: nowrap;
+    position: relative;
+    box-shadow: rgba(74, 1, 1, 0.35) 0px 5px 15px;
+}
+
+.logo:before,
+.logo:after {
+    position: absolute;
+    top: 0;
+    width: 100px;
+    height: 100%;
+    content: "";
+    z-index: 2;
+    
+}
+
+.logo:hover .logos-slide {
+    animation-play-state: paused;
+    
+}
+
+.logo-slide {
+    display: inline-block;
+    animation: 45s slide infinite linear;
+    
+
+}
+
+.logo-slide img {
+    width:  240px;
+    height: 240px;
+    margin:  0 40px;
+    
+}

@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&family=Roboto&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+nav {
+    background: white;
+    padding: 5px 90px;
+}
+
+nav ul {
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul li {
+    padding: 5px 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+nav ul li.items {
+    position: relative;
+    width: auto;
+    margin: 0 5px;
+    text-align: center;
+    order: 3;
+    text-decoration: none;
+}
+
+
+nav ul li.lopo {
+    flex: 1;
+    color: black;
+    font-size: 23px;
+    font-weight: 600;
+    /* cursor: default; */
+    user-select: none;
+    width: 200px;
+    height: 70px;
+}
+
+nav ul li a {
+    color: black;
+    font-size: 18px;
+    text-decoration: none;
+    transition: .4s;
+    list-style: none;
+}
+
+nav ul li:hover a {
+    color: black;
+}
+
+nav ul li i {
+    font-size: 23px;
+}
+
+nav ul li.btn {
+    display: none;
+}
+
+/* nav ul li.btn.hide i:before { */
+/* content: '\f00d'; */
+/* } */
+
+@media all and (max-width: 900px) {
+    nav {
+        padding: 5px 30px;
+    }
+
+    nav ul li.items {
+        width: 100%;
+        display: none;
+    }
+
+    nav ul li.items.show {
+        display: block;
+    }
+
+    nav ul li.btn {
+        display: block;
+    }
+
+
+}
+
+
+/* second */
+@import url('https://fonts.googleapis.com/css2?family=Poppins&family=Roboto&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+nav {
+    background: white;
+    padding: 5px 90px;
+}
+
+nav ul {
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul li {
+    padding: 5px 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+nav ul li.itep {
+    position: relative;
+    width: auto;
+    margin: 0 5px;
+    text-align: center;
+    order: 3;
+    text-decoration: none;
+}
+
+
+nav ul li.lomo {
+    flex: 1;
+    color: black;
+    font-size: 23px;
+    font-weight: 600;
+    /* cursor: default; */
+    user-select: none;
+    width: 200px;
+    height: 70px;
+}
+
+nav ul li a {
+    color: black;
+    font-size: 18px;
+    text-decoration: none;
+    transition: .4s;
+    list-style: none;
+}
+
+nav ul li:hover a {
+    color: black;
+}
+
+nav ul li i {
+    font-size: 23px;
+}
+
+nav ul li.botton {
+    display: none;
+}
+
+/* nav ul li.btn.hide i:before { */
+/* content: '\f00d'; */
+/* } */
+
+@media all and (max-width: 900px) {
+    nav {
+        padding: 5px 30px;
+    }
+
+    nav ul li.itep {
+        width: 100%;
+        display: none;
+    }
+
+    nav ul li.itep.show {
+        display: block;
+    }
+
+    nav ul li.botton {
+        display: block;
+    }
+
+}
